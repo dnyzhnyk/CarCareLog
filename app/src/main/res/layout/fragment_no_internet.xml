@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/backgroundColor">
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_settings_filled"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="?attr/iconColor" />
+
+    <View
+        android:id="@+id/vGlowLight"
+        android:layout_width="180dp"
+        android:layout_height="200dp"
+        android:alpha="0"
+        android:background="@drawable/bg_fuel_glow"
+        app:layout_constraintBottom_toBottomOf="@+id/ivOfflineAnimation"
+        app:layout_constraintEnd_toEndOf="@+id/ivOfflineAnimation"
+        app:layout_constraintStart_toStartOf="@+id/ivOfflineAnimation"
+        app:layout_constraintTop_toTopOf="@+id/ivOfflineAnimation" />
+
+    <ImageView
+        android:id="@+id/ivOfflineAnimation"
+        android:layout_width="180dp"
+        android:layout_height="200dp"
+        android:src="@drawable/ic_gas_station"
+        app:layout_constraintBottom_toTopOf="@+id/tvAppName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.52"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.4"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:tint="?attr/errorColor" />
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/app_name"
+        android:textSize="32sp"
+        android:fontFamily="@font/muli_black"
+        app:tint="?attr/primaryTextColor"
+        app:layout_constraintBottom_toTopOf="@+id/tvOfflineStatus"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivOfflineAnimation"/>
+
+    <TextView
+        android:id="@+id/tvOfflineStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:text="@string/error_offline_text"
+        android:fontFamily="@font/muli_bold"
+        app:tint="?attr/secondaryTextColor"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAppName"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.45"/>
+
+    <LinearLayout
+        android:id="@+id/btnRetry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_retry_button"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="12dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvOfflineStatus"
+        app:layout_constraintVertical_bias="0.8">
+
+        <ImageView
+            android:id="@+id/ivRetryIcon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_retry"
+            app:tint="?attr/contrastTextColor" />
+
+        <TextView
+            android:id="@+id/tvRetryText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:fontFamily="@font/muli_bold"
+            android:text="@string/retry_button"
+            android:textColor="?attr/contrastTextColor"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

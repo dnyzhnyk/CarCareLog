@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="day_background_color">#faf9f7</color>
+    <color name="day_item_surface_color">#e8e8e8</color>
+    <color name="day_primary_color">#436499</color>
+    <color name="day_secondary_color">#5585d4</color>
+    <color name="day_primary_text_color">#0f0f0f</color>
+    <color name="day_contrast_text_color">#FCFCFA</color>
+    <color name="day_secondary_text_color">#454545</color>
+    <color name="day_icon_color">#4a4a4a</color>
+    <color name="day_error_color">#e84343</color>
+    <color name="night_background_color">#282e38</color>
+    <color name="night_item_surface_color">#38414f</color>
+    <color name="night_primary_color">#273c5e</color>
+    <color name="night_secondary_color">#4367a3</color>
+    <color name="night_primary_text_color">#D1D1D1</color>
+    <color name="night_contrast_text_color">#e8e8e8</color>
+    <color name="night_secondary_text_color">#999999</color>
+    <color name="night_icon_color">#d9d9d9</color>
+    <color name="night_error_color">#c24848</color>
+    <color name="material_green">#43A047</color>
+    <color name="material_yellow">#FDD835</color>
+    <color name="material_red">#E53935</color>
+    <color name="material_blue">#1E88E5</color>
+    <color name="material_purple">#8E24AA</color>
+    <color name="material_deep_orange">#F4511E</color>
+
+</resources>

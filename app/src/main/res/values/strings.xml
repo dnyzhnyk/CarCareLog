@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- App Data & Configuration -->
+    <string name="app_name" translatable="false">CarCareLog</string>
+    <string name="com_auth0_scheme" translatable="false">demo</string>
+    <string name="com_auth0_domain" translatable="false">dev-dnyzhnyk.eu.auth0.com</string>
+    <string name="com_auth0_client_id" translatable="false">j7aTBPC8Taa8qAVLQXNuh40INofSHgCl</string>
+    <string name="auth0_database_connection" translatable="false">Username-Password-Authentication</string>
+
+    <!-- Authentication -->
+    <string name="sign_up_text">To log in to your account, enter your email address. We\'ll send you a one-time password to log in</string>
+    <string name="sign_up_button">Get a one-time password</string>
+    <string name="resend_code_button">Resend OTP</string>
+    <string name="enter_email_hint">Enter email here</string>
+    <string name="or_separator">or</string>
+    <string name="continue_with_google_button">Continue with Google</string>
+    <string name="continue_with_telegram_button">Continue with Telegram</string>
+    <string name="continue_with_x_button">Continue with X</string>
+    <string name="invalid_email_error">You entered an incorrect email address</string>
+    <string name="different_options_button">Choose different account sign-in options</string>
+    <string name="confirm_email_text">Confirm Email</string>
+    <string name="enter_the_code_text" formatted="true">Enter the code we\'ve sent via email to %1$s</string>
+    <string name="confirm_button">Confirm</string>
+    <string name="please_enter_all_6_digits">Please enter all 6 digits</string>
+
+    <!-- General Actions & Terms -->
+    <string name="cancel">Cancel</string>
+    <string name="create">Create</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="search">Search...</string>
+    <string name="price">Price</string>
+    <string name="qty">Qty</string>
+    <string name="days">Days</string>
+    <string name="months">Months</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tasks">Tasks</string>
+    <string name="garage">Garage</string>
+    <string name="calendar">Calendar</string>
+    <string name="statistics">Statistics</string>
+    <string name="plan_tab">Plan</string>
+    <string name="history_tab">History</string>
+    <string name="tab_history">History</string>
+    <string name="tab_maintenance_plan">Maintenance Plan</string>
+
+    <!-- Settings & Shortcuts -->
+    <string name="settings_text">Settings</string>
+    <string name="allow_notifications_text">Allow Notifications</string>
+    <string name="app_language_text">App language</string>
+    <string name="app_theme_text">App theme (Day/Night)</string>
+    <string name="choose_language_dialog" translatable="false">Choose language</string>
+    <string name="template_settings_text">Template settings</string>
+    <string name="display_currency_text">Display currency</string>
+    <string name="choose_currency_dialog">Choose currency</string>
+    <string name="quick_shortcuts_text">Quick shortcuts</string>
+    <string name="logout_button">Logout</string>
+    <string name="update_mileage_text">Update mileage</string>
+    <string name="update_mileage_subtext">Add shortcut to desktop</string>
+    <string name="quick_template_text">Quick template</string>
+    <string name="quick_template_subtext">Create a task in 1 click</string>
+    <string name="dont_support_shortcuts">Your launcher doesn\'t support shortcuts</string>
+    <string name="shortcuts_are_not_supported_on_this_device">Shortcuts are not supported on this device</string>
+
+    <!-- Vehicle Types & Characteristics -->
+    <string name="transport_car">Car</string>
+    <string name="transport_motorcycle">Motorcycle</string>
+    <string name="transport_truck">Truck</string>
+    <string name="transport_bus">Bus</string>
+    <string name="transport_bicycle">Bicycle</string>
+    <string name="transport_atv">ATV</string>
+    <string name="transmission_manual">Manual</string>
+    <string name="transmission_automatic">Automatic</string>
+    <string name="transmission_cvt">CVT</string>
+    <string name="transmission_dct">DCT (Robot)</string>
+    <string name="transmission_single_speed">Single-speed (EV)</string>
+    <string name="transmission_derailleur">Derailleur</string>
+    <string name="transmission_none">Without transmission</string>
+    <string name="fuel_gasoline">Gasoline</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_electric">Electric</string>
+    <string name="fuel_hybrid">Hybrid</string>
+    <string name="fuel_lpg">LPG (Propane)</string>
+    <string name="fuel_cng">CNG (Methane)</string>
+    <string name="fuel_hydrogen">Hydrogen</string>
+    <string name="none">Muscular strength</string>
+    <string name="manufacturer">Manufacturer</string>
+    <string name="model">Model</string>
+    <string name="transport_type">Transport type</string>
+    <string name="transmission_type">Transmission type</string>
+    <string name="fuel_type">Fuel type</string>
+    <string name="engine_capacity">Engine capacity</string>
+    <string name="vin">Vehicle Identification Number</string>
+    <string name="type_of_vehicle">Type of vehicle:</string>
+
+    <!-- Garage & Vehicle Management -->
+    <string name="my_vehicles">My vehicles</string>
+    <string name="all_vehicles">All vehicles</string>
+    <string name="vehicle_hint">Vehicle</string>
+    <string name="year_of_production">Year of production</string>
+    <string name="vehicle_name">Vehicle name</string>
+    <string name="add_to_garage">Add to garage</string>
+    <string name="add_a_new_car">Add a new car</string>
+    <string name="such_empty">Such empty</string>
+    <string name="there_are_no_vehicles_on_this_list">There are no vehicles on this list</string>
+    <string name="select_a_car">Select a car</string>
+    <string name="select_vehicle">Please select a vehicle</string>
+    <string name="unknown_vehicle">Unknown vehicle</string>
+    <string name="delete_vehicle">Delete vehicle</string>
+    <string name="update_details">Update details</string>
+    <string name="view_details">View details</string>
+    <string name="title_edit_vehicle">Edit Vehicle</string>
+    <string name="btn_update_vehicle">Update Vehicle</string>
+    <string name="title_vehicle_details">Vehicle Details</string>
+    <string name="msg_vin_decoded">VIN decoded. Please verify the data.</string>
+    <string name="msg_vin_copied">VIN copied to clipboard</string>
+
+    <!-- Odometer & Mileage -->
+    <string name="mileage_update">Mileage update</string>
+    <string name="btn_update">Update mileage</string>
+    <string name="current_mileage_km">Current mileage (km)</string>
+    <string name="new_mileage_km">New mileage (km)</string>
+    <string name="odometer_km">%1$s km</string>
+    <string name="msg_odometer_updated">Odometer updated successfully!</string>
+    <string name="odometer_updated">Vehicle odometer updated!</string>
+    <string name="update_odometer">Update Odometer?</string>
+    <string name="update_odometer_title">Update Odometer?</string>
+    <string name="update_odometer_msg">The mileage in the task (%1$d km) exceeds the vehicle\'s current odometer (%2$d km).\n\nUpdate the vehicle\'s data?</string>
+    <string name="update_odometer_message">The mileage in the task (%1$d) is greater than the current vehicle odometer (%2$d).\n\nUpdate vehicle data?</string>
+    <string name="update_odometer_message_inline">The entered mileage (%1$d) is greater than the current vehicle odometer (%2$d).\n\nUpdate vehicle data?</string>
+    <string name="btn_yes_update">Yes, update</string>
+
+    <!-- Categories & Templates -->
+    <string name="category">Category</string>
+    <string name="select_category">Select a category</string>
+    <string name="select_a_category">Select a category</string>
+    <string name="new_category">New category</string>
+    <string name="new_category_name">New category name</string>
+    <string name="create_a_new_category">Create a new category</string>
+    <string name="category_exists">A category with this name already exists</string>
+    <string name="deleting_a_category">Deleting a category</string>
+    <string name="are_you_sure_delete" formatted="true">Are you sure you want to delete category «%1$s»?</string>
+    <string name="category_id">Category #%1$d</string>
+    <string name="uncategorized">Uncategorized</string>
+    <string name="new_template">New template</string>
+    <string name="select_template">Select a template</string>
+    <string name="select_a_template">Select a template</string>
+    <string name="you_don_t_have_any_templates_yet">You don\'t have any templates yet</string>
+    <string name="no_templates">No available templates</string>
+    <string name="template_name_required">Template name *</string>
+    <string name="save_template">Save template</string>
+    <string name="editing_a_template">Editing a template</string>
+    <string name="deleting_a_template">Deleting a template</string>
+    <string name="delete_templeta_question">Are you sure you want to delete this template?</string>
+    <string name="template_conflict">Template conflict</string>
+    <string name="template_exists">A template with the same name and overlapping compatibility parameters already exists</string>
+    <string name="template_exists_title">Template already exists</string>
+    <string name="template_exists_message">A template named \'%1$s\' is compatible with this vehicle. Update its data?</string>
+    <string name="template_conflict_msg">A template named «%1$s» already matches this vehicle. Overwrite its data?</string>
+    <string name="car_compatibility">Car Compatibility \n(Leave blank for all)</string>
+    <string name="additional_fields">Additional fields (Spare parts / Works)</string>
+    <string name="add_new_field">Add new field</string>
+    <string name="field_name">Field name</string>
+    <string name="new_name">New Name</string>
+    <string name="enter_new_name">Enter new template name</string>
+    <string name="enter_the_name">Enter the name</string>
+
+    <!-- Tasks & Maintenance -->
+    <string name="new_task">New task</string>
+    <string name="task_name">Task name</string>
+    <string name="task_expense_name">Task / Expense name *</string>
+    <string name="notes_description">Notes/Description</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="notes">Notes</string>
+    <string name="notes_format">Notes: %1$s</string>
+    <string name="task_details">Task details</string>
+    <string name="detailing">Detailing</string>
+    <string name="urgency">Urgency</string>
+    <string name="task_price">Task price</string>
+    <string name="total_cost">Total cost</string>
+    <string name="load_from_template">Load from template</string>
+    <string name="save_as_template">Save as template</string>
+    <string name="save_task">Save task</string>
+    <string name="planned_tasks">Planned tasks</string>
+    <string name="completed_tasks">Completed tasks</string>
+    <string name="the_list_is_empty">The list is empty</string>
+    <string name="edit">Edit</string>
+    <string name="new_entry">New Entry</string>
+    <string name="edit_entry">Edit Entry</string>
+    <string name="update_entry">Update Entry</string>
+    <string name="save_entry">Save Entry</string>
+    <string name="delete_entry_title">Delete Task</string>
+    <string name="delete_task_title">Delete Task</string>
+    <string name="delete_task_message">Are you sure you want to delete \'%1$s\'?</string>
+    <string name="plan_next_maintenance">Schedule Next Maintenance?</string>
+    <string name="create_task_as_completed">Create task as completed</string>
+    <string name="the_task_has_already_been_completed">The task has already been completed</string>
+    <string name="complete_task">Complete Task</string>
+    <string name="complete_task_title">Complete Task</string>
+    <string name="complete">Complete</string>
+    <string name="provide_the_actual_data">Provide the actual data at the time of task completion:</string>
+    <string name="completion_date">Completion date *</string>
+    <string name="execution_date">Execution date</string>
+    <string name="mileage_optional">Mileage (optional)</string>
+    <string name="execution_mileage">Execution mileage</string>
+    <string name="planned_mileage">Planned mileage</string>
+    <string name="planned_mileage_km">Planned mileage (km)</string>
+    <string name="planned_date">Planned date</string>
+    <string name="this_is_a_recurring_task">This is a recurring task. Check or change the data for the following plan:</string>
+    <string name="task_repetition_intervals">Task repetition intervals:</string>
+    <string name="in_kilometers">In kilometers</string>
+    <string name="in_time">In time</string>
+
+    <!-- Task Statuses & Formats -->
+    <string name="status_completed">STATUS: COMPLETED</string>
+    <string name="status_planned">STATUS: PLANNED</string>
+    <string name="status_completed_label">Completed</string>
+    <string name="status_no_deadline">No deadline</string>
+    <string name="status_overdue_days">Overdue by %1$d days</string>
+    <string name="status_due_today">Today!</string>
+    <string name="status_days_left">%1$d days left</string>
+    <string name="status_or"> or </string>
+    <string name="status_overrun_km">Overrun by %1$d km</string>
+    <string name="status_km_left">%1$d km left</string>
+    <string name="status_pending">Pending</string>
+    <string name="detail_date_format">Date: %1$s\n</string>
+    <string name="detail_mileage_format">Mileage: %1$s km\n</string>
+    <string name="detail_planned_date_format">Planned date: %1$s\n</string>
+    <string name="detail_planned_mileage_format">Planned mileage: %1$s km\n</string>
+    <string name="repeat_every_header">\nRepeat every:\n</string>
+    <string name="repeat_distance_format">• %1$s km\n</string>
+    <string name="repeat_time_format">• %1$s days\n</string>
+    <string name="subitem_format">• %1$s - %2$sx (%3$s %4$s)</string>
+    <string name="price_format">%1$s %2$s</string>
+    <string name="date_not_specified">Date not specified</string>
+
+    <!-- Analytics, Filters & Sorting -->
+    <string name="analytics_title">Expense Analytics</string>
+    <string name="total_spent">Total spent</string>
+    <string name="average_per_month">Average per month</string>
+    <string name="expense_structure">Expense structure</string>
+    <string name="monthly_dynamics">Monthly dynamics</string>
+    <string name="top_expenses">Top expenses</string>
+    <string name="default_amount">0</string>
+    <string name="expenses_label">Expenses</string>
+    <string name="no_date">No date</string>
+    <string name="currency_format">%1$s %2$s</string>
+    <string name="currency_per_month_format">%1$s %2$s / mo</string>
+    <string name="total_center_text">Total\n%1$s %2$s</string>
+    <string name="filters">Filters</string>
+    <string name="filter_title">Filters</string>
+    <string name="type_of_transport">Type of transport:</string>
+    <string name="fuel_type_filter">Fuel type:</string>
+    <string name="transmission_type_filter">Transmission type:</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply</string>
+    <string name="filter_apply_button">Apply filter</string>
+    <string name="filter_categories_label">Categories (included)</string>
+    <string name="filter_categories_hint">If nothing is selected, all are shown</string>
+    <string name="filter_by_categories">Filter by categories</string>
+    <string name="select_all">Select all</string>
+    <string name="filter_period_label">Period</string>
+    <string name="select_the_period">Select the period</string>
+    <string name="filter_select_dates">Select dates</string>
+    <string name="filter_reset_period">Reset period</string>
+    <string name="filter_all_time">All time</string>
+    <string name="period_all_time">Period: All time</string>
+    <string name="period_range">Period: %1$s - %2$s</string>
+    <string name="all_history">All history</string>
+    <string name="sorting">Sorting</string>
+    <string name="sort_by">Sort by:</string>
+    <string name="date_added">Date added</string>
+    <string name="vehicle_name_sort">Vehicle name</string>
+    <string name="year_of_production_sort">Year of production</string>
+    <string name="type_of_transport_sort">Type of transport</string>
+    <string name="mileage">Mileage</string>
+    <string name="sorting_order">Sorting order:</string>
+    <string name="ascending">Ascending</string>
+    <string name="descending">Descending</string>
+
+    <!-- Errors & Validations -->
+    <string name="error_offline_text">No internet connection. Please check your network settings</string>
+    <string name="retry_button">Retry</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="error_occurred">Error occurred: %1$s</string>
+    <string name="error_fill_required_fields">Please fill required fields</string>
+    <string name="required_field">Required field</string>
+    <string name="enter_title">Please enter a title</string>
+    <string name="name_cannot_be_empty">Name cannot be empty</string>
+    <string name="error_select_vehicle">Please select a vehicle</string>
+    <string name="error_vehicle_not_found">Vehicle not found</string>
+    <string name="error_enter_odometer">Please enter the odometer value</string>
+    <string name="error_vin_length">VIN must be 17 characters</string>
+    <string name="error_creating_category">Error creating category</string>
+    <string name="error_deleting_category">Error deleting category</string>
+    <string name="error_loading_templates">Error loading templates</string>
+    <string name="error_deleting_template">Error deleting template</string>
+    <string name="error_saving_template">Error saving template</string>
+    <string name="error_loading_entries">Error loading entries</string>
+    <string name="error_saving_entry">Error saving entry</string>
+    <string name="error_deleting_entry">Error deleting entry</string>
+    <string name="entry_already_saved">This entry is already saved! Please go back.</string>
+    <string name="error_uploading_photo">Error uploading photos</string>
+    <string name="error_photo_upload">Error uploading one of the photos</string>
+    <string name="error_server_upload_link">Server error retrieving upload link</string>
+
+    <!-- Dialogs & Notifications -->
+    <string name="deleting">Deleting...</string>
+    <string name="dialog_title_warning">Warning!</string>
+    <string name="dialog_message_odometer_lower">The entered odometer value (%1$d km) is lower than the current one. This might disrupt maintenance schedules and reminders. Are you sure you want to proceed?</string>
+    <string name="dialog_title_delete_vehicle">Delete Vehicle</string>
+    <string name="dialog_message_delete_vehicle">Are you sure you want to delete %1$s from the garage? This action cannot be undone.</string>
+    <string name="dialog_message_delete_vehicle_details">Are you sure you want to delete %1$s? All expense and maintenance records will be lost forever.</string>
+    <string name="msg_vehicle_deleted">Vehicle deleted</string>
+    <string name="delete_photo_title">Delete photo?</string>
+    <string name="delete_photo_message">The photo will be removed from the task after saving.</string>
+    <string name="saved_successfully">Saved successfully!</string>
+    <string name="success_saved">Successfully saved!</string>
+    <string name="notifications_are_disabled">Notifications are disabled. Please enable them in the app settings</string>
+    <string name="MILEAGE_REMINDER_TITLE">Time to update your mileage!</string>
+    <string name="MILEAGE_REMINDER_BODY">You haven\'t updated the mileage on %1$s in over a week</string>
+    <string name="TASK_SINGLE_REMINDER_TITLE">The time for the task is approaching 🛠️</string>
+    <string name="TASK_SINGLE_REMINDER_BODY">%1$s: The task requires attention «%2$s»</string>
+    <string name="TASK_MULTIPLE_REMINDER_TITLE">The garage needs attention 🛠️</string>
+    <string name="TASK_MULTIPLE_REMINDER_BODY">You have %1$s tasks(s) that need servicing</string>
+
+</resources>

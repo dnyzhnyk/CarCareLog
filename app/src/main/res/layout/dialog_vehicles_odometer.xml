@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="?attr/primaryColor">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mileage_update"
+        android:textSize="20sp"
+        android:fontFamily="@font/muli_bold"
+        android:textColor="?attr/contrastTextColor"
+        android:layout_marginBottom="25dp"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/select_a_car"
+        android:layout_marginBottom="16dp"
+        android:textColorHint="?attr/contrastTextColor"
+        app:hintTextColor="?attr/contrastTextColor"
+        app:boxStrokeColor="@color/input_stroke_color_contrast"
+        app:boxCornerRadiusBottomEnd="15dp"
+        app:boxCornerRadiusBottomStart="15dp"
+        app:boxCornerRadiusTopEnd="15dp"
+        app:boxCornerRadiusTopStart="15dp">
+
+        <AutoCompleteTextView
+            android:id="@+id/actvVehicleSelect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/current_mileage_km"
+        android:layout_marginBottom="16dp"
+        android:textColorHint="?attr/contrastTextColor"
+        app:hintTextColor="?attr/contrastTextColor"
+        app:boxStrokeColor="@color/input_stroke_color_contrast"
+        app:boxCornerRadiusBottomEnd="15dp"
+        app:boxCornerRadiusBottomStart="15dp"
+        app:boxCornerRadiusTopEnd="15dp"
+        app:boxCornerRadiusTopStart="15dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etOldOdometer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilNewOdometer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/new_mileage_km"
+        android:theme="@style/ControlColorOverlay"
+        android:layout_marginBottom="24dp"
+        android:textColorHint="?attr/contrastTextColor"
+        app:hintTextColor="?attr/contrastTextColor"
+        app:boxStrokeColor="@color/input_stroke_color_contrast"
+        app:boxCornerRadiusBottomEnd="15dp"
+        app:boxCornerRadiusBottomStart="15dp"
+        app:boxCornerRadiusTopEnd="15dp"
+        app:boxCornerRadiusTopStart="15dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etNewOdometer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnSaveOdometer"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/save"
+        android:backgroundTint="?attr/secondaryColor"
+        android:textColor="?attr/contrastTextColor"
+        android:textSize="16sp"
+        android:fontFamily="@font/muli_bold" />
+
+    <ProgressBar
+        android:id="@+id/pbOdometerLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:color="?attr/secondaryColor"
+        android:visibility="gone" />
+
+</LinearLayout>

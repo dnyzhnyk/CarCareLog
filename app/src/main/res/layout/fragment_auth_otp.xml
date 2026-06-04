@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/backgroundColor"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_settings_filled"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?attr/iconColor" />
+
+        <ImageButton
+            android:id="@+id/btnReturn"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_return"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?attr/iconColor" />
+
+        <ImageView
+            android:id="@+id/ivEmailIllustration"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/ic_otp"
+            app:layout_constraintVertical_bias="0.20"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvConfirmTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/muli_black"
+            android:text="@string/confirm_email_text"
+            android:textColor="?attr/primaryTextColor"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivEmailIllustration" />
+
+        <TextView
+            android:id="@+id/tvOtpSubtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/muli_medium"
+            android:gravity="center"
+            android:text="@string/enter_the_code_text"
+            android:textColor="?attr/secondaryTextColor"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvConfirmTitle" />
+
+        <LinearLayout
+            android:id="@+id/llOtpContainer"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvOtpSubtitle">
+
+            <EditText
+                android:id="@+id/otp1"
+                style="@style/OtpBoxStyle" />
+            <EditText
+                android:id="@+id/otp2"
+                style="@style/OtpBoxStyle" />
+            <EditText
+                android:id="@+id/otp3"
+                style="@style/OtpBoxStyle" />
+            <EditText
+                android:id="@+id/otp4"
+                style="@style/OtpBoxStyle" />
+            <EditText
+                android:id="@+id/otp5"
+                style="@style/OtpBoxStyle" />
+            <EditText
+                android:id="@+id/otp6"
+                style="@style/OtpBoxStyle" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvOtpError"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="?attr/errorColor"
+            android:textSize="14sp"
+            android:fontFamily="@font/muli_bold"
+            app:layout_constraintEnd_toEndOf="@id/llOtpContainer"
+            app:layout_constraintStart_toStartOf="@id/llOtpContainer"
+            app:layout_constraintTop_toBottomOf="@id/llOtpContainer" />
+
+        <TextView
+            android:id="@+id/tvResendTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/muli_medium"
+            android:textColor="?attr/secondaryTextColor"
+            android:textSize="14sp"
+            android:text="00:60"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvOtpError" />
+
+        <LinearLayout
+            android:id="@+id/llButtonsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvResendTimer">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnResendOtp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:textSize="16sp"
+                android:text="@string/resend_code_button"
+                android:textAllCaps="false"
+                android:fontFamily="@font/muli_bold"
+                android:textColor="?attr/secondaryColor"
+                app:strokeColor="?attr/secondaryColor"
+                app:strokeWidth="2dp"
+                app:cornerRadius="18dp"
+                android:enabled="false" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerify"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="?attr/secondaryColor"
+                android:fontFamily="@font/muli_bold"
+                android:text="@string/confirm_button"
+                android:textAllCaps="false"
+                android:textColor="?attr/contrastTextColor"
+                android:textSize="16sp"
+                app:strokeColor="?attr/secondaryColor"
+                app:strokeWidth="2dp"
+                app:cornerRadius="18dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btnChangeMethod"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/muli_bold"
+            android:padding="10dp"
+            android:text="@string/different_options_button"
+            android:textColor="?attr/secondaryTextColor"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/llButtonsContainer"
+            app:layout_constraintVertical_bias="0.95" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="512"
+    android:viewportHeight="509.64">
+
+    <path
+        android:fillColor="?attr/twitter_background"
+        android:pathData="M256,0A254.82,254.82 0,1 1 256,509.64A254.82,254.82 0,1 1 256,0Z" />
+
+    <path
+        android:fillColor="?attr/twitter_logo_color"
+        android:fillType="evenOdd"
+        android:pathData="M323.74,148.35h36.12l-78.91,90.2l92.83,122.73h-72.69l-56.93,-74.43l-65.15,74.43h-36.14l84.4,-96.47l-89.05,-116.46h74.53l51.46,68.04l59.53,-68.04zM311.06,339.66h20.02l-129.2,-170.82h-21.48l130.66,170.82z" />
+
+</vector>

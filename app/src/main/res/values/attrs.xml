@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <attr name="backgroundColor" format="color"/>
+    <attr name="itemSurfaceColor" format="color"/>
+    <attr name="primaryColor" format="color"/>
+    <attr name="secondaryColor" format="color"/>
+    <attr name="primaryTextColor" format="color"/>
+    <attr name="contrastTextColor" format="color"/>
+    <attr name="secondaryTextColor" format="color"/>
+    <attr name="iconColor" format="color"/>
+    <attr name="errorColor" format="color"/>
+    <attr name="twitter_background" format="color"/>
+    <attr name="twitter_logo_color" format="color"/>
+
+</resources>

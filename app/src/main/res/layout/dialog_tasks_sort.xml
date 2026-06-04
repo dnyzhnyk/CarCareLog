@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?attr/primaryColor"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="?attr/contrastTextColor" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="@font/muli_bold"
+        android:text="@string/sorting"
+        android:textColor="?attr/contrastTextColor"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/muli_bold"
+        android:text="@string/sort_by"
+        android:layout_marginBottom="15dp"
+        android:textColor="?attr/contrastTextColor"
+        android:textSize="16sp" />
+
+    <RadioGroup
+        android:id="@+id/rgSortField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/rbSortDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/date_added" />
+
+        <RadioButton
+            android:id="@+id/rbSortUrgency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/urgency" />
+
+        <RadioButton
+            android:id="@+id/rbSortPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/task_price" />
+
+        <RadioButton
+            android:id="@+id/rbSortName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/task_name" />
+
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/muli_bold"
+        android:text="@string/sorting_order"
+        android:layout_marginBottom="15dp"
+        android:textSize="16sp"
+        android:textColor="?attr/contrastTextColor" />
+
+    <RadioGroup
+        android:id="@+id/rgSortDirection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rbSortAsc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/ascending" />
+
+        <RadioButton
+            android:id="@+id/rbSortDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:buttonTint="@color/radio_button_selector"
+            android:textColor="?attr/contrastTextColor"
+            android:text="@string/descending" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnApplySort"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="?attr/secondaryColor"
+        android:fontFamily="@font/muli_bold"
+        android:text="@string/apply"
+        android:textColor="?attr/contrastTextColor"
+        android:textSize="16sp" />
+
+</LinearLayout>

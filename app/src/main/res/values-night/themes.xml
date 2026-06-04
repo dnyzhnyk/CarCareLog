@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="Theme.CarCareLog" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="backgroundColor">@color/night_background_color</item>
+        <item name="itemSurfaceColor">@color/night_item_surface_color</item>
+        <item name="primaryColor">@color/night_primary_color</item>
+        <item name="secondaryColor">@color/night_secondary_color</item>
+        <item name="primaryTextColor">@color/night_primary_text_color</item>
+        <item name="contrastTextColor">@color/night_contrast_text_color</item>
+        <item name="secondaryTextColor">@color/night_contrast_text_color</item>
+        <item name="iconColor">@color/night_icon_color</item>
+        <item name="errorColor">@color/night_error_color</item>
+        <item name="twitter_background">#FFFFFFFF</item>
+        <item name="twitter_logo_color">#FF000000</item>
+    </style>
+
+</resources>

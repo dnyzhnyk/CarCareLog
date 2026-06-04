@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:autoMirrored="true"
+    android:tint="#FF000000">
+
+    <group
+        android:pivotX="350"
+        android:pivotY="350"
+        android:rotation="-90">
+
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M400,880L0,480L400,80L471,151L142,480L471,809L400,880Z"/>
+
+    </group>
+
+</vector>

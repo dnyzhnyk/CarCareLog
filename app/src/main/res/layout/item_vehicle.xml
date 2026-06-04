@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="?attr/itemSurfaceColor">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivCarImage"
+            android:layout_width="150dp"
+            android:layout_height="90dp"
+            android:scaleType="centerCrop"
+            android:background="?attr/secondaryColor"
+            app:shapeAppearanceOverlay="@style/RoundedImageView"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvCarName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="@font/muli_bold"
+            android:textColor="?attr/primaryTextColor"
+            android:textSize="18sp"
+            app:layout_constraintStart_toEndOf="@id/ivCarImage"
+            app:layout_constraintTop_toTopOf="@id/ivCarImage"/>
+
+        <TextView
+            android:id="@+id/tvOdometer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/muli_medium"
+            android:textColor="?attr/primaryTextColor"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tvCarName"
+            app:layout_constraintEnd_toEndOf="@id/tvCarName"
+            app:layout_constraintTop_toBottomOf="@id/tvCarName"/>
+
+        <TextView
+            android:id="@+id/tvYearShort"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/muli"
+            android:textColor="?attr/primaryTextColor"
+            android:textSize="13sp"
+            app:layout_constraintStart_toStartOf="@id/tvCarName"
+            app:layout_constraintEnd_toEndOf="@id/tvCarName"
+            app:layout_constraintTop_toBottomOf="@id/tvOdometer"/>
+
+        <ImageButton
+            android:id="@+id/btnCarOptions"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_actions"
+            app:tint="?attr/iconColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/btnExpand"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_expand"
+            app:tint="?attr/iconColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/ivCarImage" />
+
+        <LinearLayout
+            android:id="@+id/llExpandedContent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@id/ivCarImage"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:visibility="visible">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?attr/primaryTextColor"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/rowMake"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingVertical="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_factory"
+                    app:tint="?attr/iconColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/manufacturer"
+                    android:layout_marginStart="12dp"
+                    android:fontFamily="@font/muli"
+                    android:textColor="?attr/secondaryTextColor"/>
+
+                <TextView
+                    android:id="@+id/tvMake"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/muli_bold"
+                    android:textColor="?attr/primaryTextColor"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowModel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingVertical="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_steering_wheel"
+                    app:tint="?attr/iconColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/model"
+                    android:fontFamily="@font/muli"
+                    android:textColor="?attr/secondaryTextColor"/>
+
+                <TextView
+                    android:id="@+id/tvModel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/muli_bold"
+                    android:textColor="?attr/primaryTextColor"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowTransportType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingVertical="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_car"
+                    app:tint="?attr/iconColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/transport_type"
+                    android:fontFamily="@font/muli"
+                    android:textColor="?attr/secondaryTextColor"/>
+
+                <TextView
+                    android:id="@+id/tvTransportType"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/muli_bold"
+                    android:textColor="?attr/primaryTextColor"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowTransmission"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingVertical="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_transmission"
+                    app:tint="?attr/iconColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/transmission_type"
+                    android:fontFamily="@font/muli"
+                    android:textColor="?attr/secondaryTextColor"/>
+
+                <TextView
+                    android:id="@+id/tvTransmission"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/muli_bold"
+                    android:textColor="?attr/primaryTextColor"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowFuel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingVertical="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_fuel"
+                    app:tint="?attr/iconColor" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/fuel_type"
+                    android:fontFamily="@font/muli"
+                    android:textColor="?attr/secondaryTextColor"/>
+
+                <TextView
+                    android:id="@+id/tvFuel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/muli_bold"
+                    android:textColor="?attr/primaryTextColor" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

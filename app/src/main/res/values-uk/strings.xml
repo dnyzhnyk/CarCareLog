@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- App Data & Configuration -->
+    <string name="app_name" translatable="false">CarCareLog</string>
+    <string name="com_auth0_scheme" translatable="false">demo</string>
+    <string name="com_auth0_domain" translatable="false">dev-dnyzhnyk.eu.auth0.com</string>
+    <string name="com_auth0_client_id" translatable="false">j7aTBPC8Taa8qAVLQXNuh40INofSHgCl</string>
+    <string name="auth0_database_connection" translatable="false">Username-Password-Authentication</string>
+
+    <!-- Authentication -->
+    <string name="sign_up_text">Щоб увійти до акаунту, введіть свій email. Ми надішлемо одноразовий пароль для входу</string>
+    <string name="sign_up_button">Отримати одноразовий пароль</string>
+    <string name="resend_code_button">Новий код</string>
+    <string name="enter_email_hint">Введіть email</string>
+    <string name="or_separator">або</string>
+    <string name="continue_with_google_button">Продовжити з Google</string>
+    <string name="continue_with_telegram_button">Продовжити з Telegram</string>
+    <string name="continue_with_x_button">Продовжити з X</string>
+    <string name="invalid_email_error">Ви ввели неправильну електронну адресу</string>
+    <string name="different_options_button">Обрати інші способи входу</string>
+    <string name="confirm_email_text">Підтвердження Email</string>
+    <string name="enter_the_code_text" formatted="true">Введіть код, який ми надіслали на %1$s</string>
+    <string name="confirm_button">Підтвердити</string>
+    <string name="please_enter_all_6_digits">Будь ласка, введіть усі 6 цифр</string>
+
+    <!-- General Actions & Terms -->
+    <string name="cancel">Скасувати</string>
+    <string name="create">Створити</string>
+    <string name="delete">Видалити</string>
+    <string name="save">Зберегти</string>
+    <string name="update">Оновити</string>
+    <string name="yes">Так</string>
+    <string name="no">Ні</string>
+    <string name="ok">ОК</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="btn_delete">Видалити</string>
+    <string name="search">Пошук...</string>
+    <string name="price">Ціна</string>
+    <string name="qty">К-ть</string>
+    <string name="days">Дні</string>
+    <string name="months">Місяці</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tasks">Завдання</string>
+    <string name="garage">Гараж</string>
+    <string name="calendar">Календар</string>
+    <string name="statistics">Статистика</string>
+    <string name="plan_tab">План</string>
+    <string name="history_tab">Історія</string>
+    <string name="tab_history">Історія</string>
+    <string name="tab_maintenance_plan">План обслуговування</string>
+
+    <!-- Settings & Shortcuts -->
+    <string name="settings_text">Налаштування</string>
+    <string name="allow_notifications_text">Дозволити сповіщення</string>
+    <string name="app_language_text">Мова застосунку</string>
+    <string name="app_theme_text">Тема застосунку (День/Ніч)</string>
+    <string name="choose_language_dialog" translatable="false">Choose language</string>
+    <string name="template_settings_text">Налаштування шаблонів</string>
+    <string name="display_currency_text">Валюта відображення</string>
+    <string name="choose_currency_dialog">Вибір валюти</string>
+    <string name="quick_shortcuts_text">Швидкі дії (ярлики)</string>
+    <string name="logout_button">Вийти</string>
+    <string name="update_mileage_text">Оновити пробіг</string>
+    <string name="update_mileage_subtext">Додати ярлик на робочий стіл</string>
+    <string name="quick_template_text">Швидкий шаблон</string>
+    <string name="quick_template_subtext">Створити завдання в 1 клік</string>
+    <string name="dont_support_shortcuts">Ваш лаунчер не підтримує ярлики</string>
+    <string name="shortcuts_are_not_supported_on_this_device">Ярлики не підтримуються на цьому пристрої</string>
+
+    <!-- Vehicle Types & Characteristics -->
+    <string name="transport_car">Легковий автомобіль</string>
+    <string name="transport_motorcycle">Мотоцикл</string>
+    <string name="transport_truck">Вантажівка</string>
+    <string name="transport_bus">Автобус</string>
+    <string name="transport_bicycle">Велосипед</string>
+    <string name="transport_atv">Квадроцикл</string>
+    <string name="transmission_manual">Механічна</string>
+    <string name="transmission_automatic">Автоматична</string>
+    <string name="transmission_cvt">Варіатор (CVT)</string>
+    <string name="transmission_dct">Робот (DCT)</string>
+    <string name="transmission_single_speed">Одноступін.</string>
+    <string name="transmission_derailleur">Перемикач передач</string>
+    <string name="transmission_none">Без трансмисії</string>
+    <string name="fuel_gasoline">Бензин</string>
+    <string name="fuel_diesel">Дизель</string>
+    <string name="fuel_electric">Електро</string>
+    <string name="fuel_hybrid">Гібрид</string>
+    <string name="fuel_lpg">Газ (Пропан)</string>
+    <string name="fuel_cng">Газ (Метан)</string>
+    <string name="fuel_hydrogen">Водень</string>
+    <string name="none">М\'язова сила</string>
+    <string name="manufacturer">Марка</string>
+    <string name="model">Модель</string>
+    <string name="transport_type">Тип транспорту</string>
+    <string name="transmission_type">Тип трансмісії</string>
+    <string name="fuel_type">Тип пального</string>
+    <string name="engine_capacity">Об\'єм двигуна</string>
+    <string name="vin">VIN-код (Ідентифікаційний номер)</string>
+    <string name="type_of_vehicle">Тип ТЗ:</string>
+
+    <!-- Garage & Vehicle Management -->
+    <string name="my_vehicles">Мій транспорт</string>
+    <string name="all_vehicles">Усі ТЗ</string>
+    <string name="vehicle_hint">Транспорт</string>
+    <string name="year_of_production">Рік випуску</string>
+    <string name="vehicle_name">Назва ТЗ</string>
+    <string name="add_to_garage">Додати в гараж</string>
+    <string name="add_a_new_car">Додати новий ТЗ</string>
+    <string name="such_empty">Тут поки порожньо</string>
+    <string name="there_are_no_vehicles_on_this_list">У цьому списку немає транспортних засобів</string>
+    <string name="select_a_car">Виберіть ТЗ</string>
+    <string name="select_vehicle">Будь ласка, виберіть ТЗ</string>
+    <string name="unknown_vehicle">Невідомий ТЗ</string>
+    <string name="delete_vehicle">Видалити ТЗ</string>
+    <string name="update_details">Оновити дані</string>
+    <string name="view_details">Переглянути деталі</string>
+    <string name="title_edit_vehicle">Редагування ТЗ</string>
+    <string name="btn_update_vehicle">Зберегти зміни</string>
+    <string name="title_vehicle_details">Деталі ТЗ</string>
+    <string name="msg_vin_decoded">VIN розшифровано. Будь ласка, перевірте дані.</string>
+    <string name="msg_vin_copied">VIN скопійовано в буфер обміну</string>
+
+    <!-- Odometer & Mileage -->
+    <string name="mileage_update">Оновлення пробігу</string>
+    <string name="btn_update">Оновити пробіг</string>
+    <string name="current_mileage_km">Поточний пробіг (км)</string>
+    <string name="new_mileage_km">Новий пробіг (км)</string>
+    <string name="odometer_km">%1$s км</string>
+    <string name="msg_odometer_updated">Пробіг успішно оновлено!</string>
+    <string name="odometer_updated">Пробіг ТЗ оновлено!</string>
+    <string name="update_odometer">Оновити пробіг?</string>
+    <string name="update_odometer_title">Оновити пробіг?</string>
+    <string name="update_odometer_msg">Пробіг у завданні (%1$d км) перевищує поточний пробіг ТЗ (%2$d км).\n\nОновити дані ТЗ?</string>
+    <string name="update_odometer_message">Пробіг у завданні (%1$d) більший за поточний пробіг ТЗ (%2$d).\n\nОновити дані ТЗ?</string>
+    <string name="update_odometer_message_inline">Введений пробіг (%1$d) більший за поточний пробіг ТЗ (%2$d).\n\nОновити дані ТЗ?</string>
+    <string name="btn_yes_update">Так, оновити</string>
+
+    <!-- Categories & Templates -->
+    <string name="category">Категорія</string>
+    <string name="select_category">Виберіть категорію</string>
+    <string name="select_a_category">Виберіть категорію</string>
+    <string name="new_category">Нова категорія</string>
+    <string name="new_category_name">Назва нової категорії</string>
+    <string name="create_a_new_category">Створити нову категорію</string>
+    <string name="category_exists">Категорія з такою назвою вже існує</string>
+    <string name="deleting_a_category">Видалення категорії</string>
+    <string name="are_you_sure_delete" formatted="true">Ви впевнені, що хочете видалити категорію «%1$s»?</string>
+    <string name="category_id">Категорія #%1$d</string>
+    <string name="uncategorized">Без категорії</string>
+    <string name="new_template">Новий шаблон</string>
+    <string name="select_template">Виберіть шаблон</string>
+    <string name="select_a_template">Виберіть шаблон</string>
+    <string name="you_don_t_have_any_templates_yet">У вас поки немає шаблонів</string>
+    <string name="no_templates">Немає доступних шаблонів</string>
+    <string name="template_name_required">Назва шаблону *</string>
+    <string name="save_template">Зберегти шаблон</string>
+    <string name="editing_a_template">Редагування шаблону</string>
+    <string name="deleting_a_template">Видалення шаблону</string>
+    <string name="delete_templeta_question">Ви впевнені, що хочете видалити цей шаблон?</string>
+    <string name="template_conflict">Конфлікт шаблонів</string>
+    <string name="template_exists">Шаблон з такою самою назвою та параметрами сумісності вже існує</string>
+    <string name="template_exists_title">Шаблон уже існує</string>
+    <string name="template_exists_message">Шаблон із назвою \'%1$s\' уже сумісний з цим ТЗ. Оновити його дані?</string>
+    <string name="template_conflict_msg">Шаблон із назвою «%1$s» вже підходить для цього ТЗ. Перезаписати його дані?</string>
+    <string name="car_compatibility">Сумісність із ТЗ \n(Залиште порожнім для всіх)</string>
+    <string name="additional_fields">Додаткові поля (Запчастини / Роботи)</string>
+    <string name="add_new_field">Додати нове поле</string>
+    <string name="field_name">Назва поля</string>
+    <string name="new_name">Нова назва</string>
+    <string name="enter_new_name">Введіть нову назву шаблону</string>
+    <string name="enter_the_name">Введіть назву</string>
+
+    <!-- Tasks & Maintenance -->
+    <string name="new_task">Нове завдання</string>
+    <string name="task_name">Назва завдання</string>
+    <string name="task_expense_name">Назва завдання / витрати *</string>
+    <string name="notes_description">Нотатки / Опис</string>
+    <string name="description_optional">Опис (необов\'язково)</string>
+    <string name="notes">Нотатки</string>
+    <string name="notes_format">Нотатки: %1$s</string>
+    <string name="task_details">Деталі завдання</string>
+    <string name="detailing">Деталізація</string>
+    <string name="urgency">Терміновість</string>
+    <string name="task_price">Вартість завдання</string>
+    <string name="total_cost">Загальна вартість</string>
+    <string name="load_from_template">Завантажити із шаблону</string>
+    <string name="save_as_template">Зберегти як шаблон</string>
+    <string name="save_task">Зберегти завдання</string>
+    <string name="planned_tasks">Заплановані завдання</string>
+    <string name="completed_tasks">Виконані завдання</string>
+    <string name="the_list_is_empty">Список порожній</string>
+    <string name="edit">Змінити</string>
+    <string name="new_entry">Новий запис</string>
+    <string name="edit_entry">Редагувати запис</string>
+    <string name="update_entry">Оновити запис</string>
+    <string name="save_entry">Зберегти запис</string>
+    <string name="delete_entry_title">Видалити завдання</string>
+    <string name="delete_task_title">Видалити завдання</string>
+    <string name="delete_task_message">Ви впевнені, що хочете видалити \'%1$s\'?</string>
+    <string name="plan_next_maintenance">Запланувати наступне обслуговування?</string>
+    <string name="create_task_as_completed">Створити як виконане</string>
+    <string name="the_task_has_already_been_completed">Завдання вже виконано</string>
+    <string name="complete_task">Виконати</string>
+    <string name="complete_task_title">Виконання завдання</string>
+    <string name="complete">Виконати</string>
+    <string name="provide_the_actual_data">Вкажіть актуальні дані на момент виконання завдання:</string>
+    <string name="completion_date">Дата виконання *</string>
+    <string name="execution_date">Дата виконання</string>
+    <string name="mileage_optional">Пробіг (необов\'язково)</string>
+    <string name="execution_mileage">Пробіг виконання</string>
+    <string name="planned_mileage">Запланований пробіг</string>
+    <string name="planned_mileage_km">Запланований пробіг (км)</string>
+    <string name="planned_date">Запланована дата</string>
+    <string name="this_is_a_recurring_task">Це регулярне завдання. Перевірте або змініть дані для наступного плану:</string>
+    <string name="task_repetition_intervals">Інтервали повторення завдання:</string>
+    <string name="in_kilometers">За пробігом</string>
+    <string name="in_time">За часом</string>
+
+    <!-- Task Statuses & Formats -->
+    <string name="status_completed">СТАТУС: ВИКОНАНО</string>
+    <string name="status_planned">СТАТУС: ЗАПЛАНОВАНО</string>
+    <string name="status_completed_label">Виконано</string>
+    <string name="status_no_deadline">Без терміну</string>
+    <string name="status_overdue_days">Прострочено на %1$d дн.</string>
+    <string name="status_due_today">Сьогодні!</string>
+    <string name="status_days_left">Залишилося %1$d дн.</string>
+    <string name="status_or"> або </string>
+    <string name="status_overrun_km">Перепробіг %1$d км</string>
+    <string name="status_km_left">Залишилося %1$d км</string>
+    <string name="status_pending">В очікуванні</string>
+    <string name="detail_date_format">Дата: %1$s\n</string>
+    <string name="detail_mileage_format">Пробіг: %1$s км\n</string>
+    <string name="detail_planned_date_format">План. дата: %1$s\n</string>
+    <string name="detail_planned_mileage_format">План. пробіг: %1$s км\n</string>
+    <string name="repeat_every_header">\nПовторювати кожні:\n</string>
+    <string name="repeat_distance_format">• %1$s км\n</string>
+    <string name="repeat_time_format">• %1$s дн.\n</string>
+    <string name="subitem_format">• %1$s - %2$sx (%3$s %4$s)</string>
+    <string name="price_format">%1$s %2$s</string>
+    <string name="date_not_specified">Дату не вказано</string>
+
+    <!-- Analytics, Filters & Sorting -->
+    <string name="analytics_title">Аналітика витрат</string>
+    <string name="total_spent">Усього витрачено</string>
+    <string name="average_per_month">У середньому за місяць</string>
+    <string name="expense_structure">Структура витрат</string>
+    <string name="monthly_dynamics">Динаміка по місяцях</string>
+    <string name="top_expenses">Топ витрат</string>
+    <string name="default_amount">0</string>
+    <string name="expenses_label">Витрати</string>
+    <string name="no_date">Без дати</string>
+    <string name="currency_format">%1$s %2$s</string>
+    <string name="currency_per_month_format">%1$s %2$s / міс.</string>
+    <string name="total_center_text">Разом\n%1$s %2$s</string>
+    <string name="filters">Фільтри</string>
+    <string name="filter_title">Фільтри</string>
+    <string name="type_of_transport">Тип транспорту:</string>
+    <string name="fuel_type_filter">Тип пального:</string>
+    <string name="transmission_type_filter">Тип трансмісії:</string>
+    <string name="reset">Скинути</string>
+    <string name="apply">Застосувати</string>
+    <string name="filter_apply_button">Застосувати фільтр</string>
+    <string name="filter_categories_label">Категорії (включено)</string>
+    <string name="filter_categories_hint">Якщо нічого не вибрано, показані всі</string>
+    <string name="filter_by_categories">Фільтр за категоріями</string>
+    <string name="select_all">Вибрати всі</string>
+    <string name="filter_period_label">Період</string>
+    <string name="select_the_period">Виберіть період</string>
+    <string name="filter_select_dates">Вибрати дати</string>
+    <string name="filter_reset_period">Скинути період</string>
+    <string name="filter_all_time">За весь час</string>
+    <string name="period_all_time">Період: За весь час</string>
+    <string name="period_range">Період: %1$s - %2$s</string>
+    <string name="all_history">Уся історія</string>
+    <string name="sorting">Сортування</string>
+    <string name="sort_by">Сортувати за:</string>
+    <string name="date_added">Датою додавання</string>
+    <string name="vehicle_name_sort">Назвою ТЗ</string>
+    <string name="year_of_production_sort">Роком випуску</string>
+    <string name="type_of_transport_sort">Типом транспорту</string>
+    <string name="mileage">Пробігом</string>
+    <string name="sorting_order">Порядок сортування:</string>
+    <string name="ascending">За зростанням</string>
+    <string name="descending">За спаданням</string>
+
+    <!-- Errors & Validations -->
+    <string name="error_offline_text">Немає з\'єднання з інтернетом. Будь ласка, перевірте налаштування мережі</string>
+    <string name="retry_button">Повторити</string>
+    <string name="error_prefix">Помилка: %1$s</string>
+    <string name="error_occurred">Сталася помилка: %1$s</string>
+    <string name="error_fill_required_fields">Будь ласка, заповніть обов\'язкові поля</string>
+    <string name="required_field">Обов\'язкове поле</string>
+    <string name="enter_title">Будь ласка, введіть назву</string>
+    <string name="name_cannot_be_empty">Назва не може бути порожньою</string>
+    <string name="error_select_vehicle">Будь ласка, виберіть транспорт</string>
+    <string name="error_vehicle_not_found">Транспорт не знайдено</string>
+    <string name="error_enter_odometer">Будь ласка, введіть значення пробігу</string>
+    <string name="error_vin_length">VIN має складатися з 17 символів</string>
+    <string name="error_creating_category">Помилка створення категорії</string>
+    <string name="error_deleting_category">Помилка видалення категорії</string>
+    <string name="error_loading_templates">Помилка завантаження шаблонів</string>
+    <string name="error_deleting_template">Помилка видалення шаблону</string>
+    <string name="error_saving_template">Помилка збереження шаблону</string>
+    <string name="error_loading_entries">Помилка завантаження записів</string>
+    <string name="error_saving_entry">Помилка збереження запису</string>
+    <string name="error_deleting_entry">Помилка видалення запису</string>
+    <string name="entry_already_saved">Цей запис уже збережено! Будь ласка, поверніться назад.</string>
+    <string name="error_uploading_photo">Помилка завантаження фотографій</string>
+    <string name="error_photo_upload">Помилка під час завантаження одного з фото</string>
+    <string name="error_server_upload_link">Помилка сервера під час отримання посилання на завантаження</string>
+
+    <!-- Dialogs & Notifications -->
+    <string name="deleting">Видалення...</string>
+    <string name="dialog_title_warning">Увага!</string>
+    <string name="dialog_message_odometer_lower">Введений пробіг (%1$d км) менший за поточний. Це може порушити графіки обслуговування та нагадування. Ви впевнені, що хочете продовжити?</string>
+    <string name="dialog_title_delete_vehicle">Видалити ТЗ</string>
+    <string name="dialog_message_delete_vehicle">Ви впевнені, що хочете видалити %1$s з гаража? Цю дію неможливо скасувати.</string>
+    <string name="dialog_message_delete_vehicle_details">Ви впевнені, що хочете видалити %1$s? Усі записи про витрати та обслуговування будуть втрачені назавжди.</string>
+    <string name="msg_vehicle_deleted">Транспортний засіб видалено</string>
+    <string name="delete_photo_title">Видалити фото?</string>
+    <string name="delete_photo_message">Фотографію буде видалено із завдання після збереження.</string>
+    <string name="saved_successfully">Успішно збережено!</string>
+    <string name="success_saved">Успішно збережено!</string>
+    <string name="notifications_are_disabled">Сповіщення вимкнено. Будь ласка, увімкніть їх у налаштуваннях застосунку</string>
+    <string name="MILEAGE_REMINDER_TITLE">Час оновити пробіг!</string>
+    <string name="MILEAGE_REMINDER_BODY">Ви не оновлювали пробіг у %1$s більше тижня</string>
+    <string name="TASK_SINGLE_REMINDER_TITLE">Наближається час для завдання 🛠️</string>
+    <string name="TASK_SINGLE_REMINDER_BODY">%1$s: Завдання потребує уваги «%2$s»</string>
+    <string name="TASK_MULTIPLE_REMINDER_TITLE">Гараж потребує уваги 🛠️</string>
+    <string name="TASK_MULTIPLE_REMINDER_BODY">У вас є %1$s завдань, що потребують обслуговування</string>
+
+</resources>
